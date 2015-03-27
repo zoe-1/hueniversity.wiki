@@ -1,1 +1,0 @@
-# **Hueniversity wiki!**
