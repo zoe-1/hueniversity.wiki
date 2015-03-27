@@ -1,1 +1,1 @@
-Welcome to the hueniversity wiki!
+# **Hueniversity wiki!**
