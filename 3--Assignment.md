@@ -24,5 +24,4 @@
 [@TheAlphaNerd Assignment3](https://github.com/TheAlphaNerd/hueniversity/tree/assignment-3)<br/>
 [@Chyld Assignment3](https://github.com/chyld/hueniversity/tree/assignment-003)<br/>
 [@idanwe Assignment3](https://github.com/idanwe/hueniversity/tree/assignment3)<br/>
-[@zoe-1 Assignment3](https://github.com/zoe-1/hueniversity/tree/assignment3)<br/>
 Go read their code :-)
