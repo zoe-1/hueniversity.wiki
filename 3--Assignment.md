@@ -17,7 +17,4 @@
 3.  [Install Packages Using npm](https://github.com/zoe-1/hueniversity/wiki/3.3-Install-Packages)
 4.  [Refactor Start Up Process](https://github.com/zoe-1/hueniversity/wiki/3.4-Refactor-startup-process) 
 5.  [Testing with lab and code](https://github.com/zoe-1/hueniversity/wiki/3.5-Testing-with-lab-and-code)    
-5.  Export init() from ./lib/index.js and invoke the init() from start.js.<br/>
-    start.js should be located in the root directory of the project. 
-6.  Write test
-
+7.  Your done! Make sure you get %100 coverage with tests. 
