@@ -13,6 +13,7 @@
 
 ### Contents
 1.  [Configure for Travis](https://github.com/zoe-1/hueniversity/wiki/3.1-Configure-for-Travis)<br/>
+2.  Install Packages Using npm
 2.  Refactor the server.init() method to accept port and callback parameters.<br/>
     The callback() will gracefully handle any error state as well as reference the server object.  <br/>
     Additionally, this callback allows us stop the server when running tests. <br/>
