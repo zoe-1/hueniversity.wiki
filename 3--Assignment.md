@@ -14,11 +14,9 @@
 ### Contents
 1.  [git setup](https://github.com/zoe-1/hueniversity/wiki/3.1-git-setup)
 2.  [Configure for Travis](https://github.com/zoe-1/hueniversity/wiki/3.2-Configure-for-Travis)<br/>
-2.  [Install Packages Using npm](https://github.com/zoe-1/hueniversity/wiki/3.3-Install-Packages)
-2.  Refactor the server.init() method to accept port and callback parameters.<br/>
-    The callback() will gracefully handle any error state as well as reference the server object.  <br/>
-    Additionally, this callback allows us stop the server when running tests. <br/>
-3.  Export init() from ./lib/index.js and invoke the init() from start.js.<br/>
+3.  [Install Packages Using npm](https://github.com/zoe-1/hueniversity/wiki/3.3-Install-Packages)
+4.  [Refactor Start Up Process](https://github.com/zoe-1/hueniversity/wiki/3.4-Refactor-startup-process)    
+5.  Export init() from ./lib/index.js and invoke the init() from start.js.<br/>
     start.js should be located in the root directory of the project. 
-4.  Write test
+6.  Write test
 
