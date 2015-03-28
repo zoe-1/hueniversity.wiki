@@ -18,3 +18,11 @@
 4.  [Refactor Start Up Process](https://github.com/zoe-1/hueniversity/wiki/3.4-Refactor-startup-process) 
 5.  [Testing with lab and code](https://github.com/zoe-1/hueniversity/wiki/3.5-Testing-with-lab-and-code)    
 7.  Your done! Make sure you get %100 coverage with tests. 
+
+
+### Credits Resources Used to Build this Tutorial:
+[@TheAlphaNerd Assignment3](https://github.com/TheAlphaNerd/hueniversity/tree/assignment-3)<br/>
+[@Chyld Assignment3](https://github.com/chyld/hueniversity/tree/assignment-003)<br/>
+[@idanwe Assignment3](https://github.com/idanwe/hueniversity/tree/assignment3)<br/>
+[@zoe-1 Assignment3](https://github.com/zoe-1/hueniversity/tree/assignment3)<br/>
+Go read their code :-)
