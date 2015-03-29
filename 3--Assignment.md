@@ -20,7 +20,7 @@
 7.  Your done! Make sure you get %100 coverage with tests. 
 
 
-### Credits Resources Used to Build this Tutorial:
+### Resources Used to Build this Tutorial:
 [@TheAlphaNerd Assignment3](https://github.com/TheAlphaNerd/hueniversity/tree/assignment-3)<br/>
 [@Chyld Assignment3](https://github.com/chyld/hueniversity/tree/assignment-003)<br/>
 [@idanwe Assignment3](https://github.com/idanwe/hueniversity/tree/assignment3)<br/>
